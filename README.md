@@ -1,24 +1,24 @@
-<!-- LISTENING -->
-<h2 align="center">🎧 Listening Skills</h2>
+<!-- SPEAKING -->
+<h2 align="center">🎤 Speaking Skills</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Listening%20Skills-Active%20Learning-blue?style=for-the-badge&logo=googlepodcasts&logoColor=white" />
+  <img src="https://img.shields.io/badge/Speaking%20Skills-Active%20Learning-orange?style=for-the-badge&logo=googlevoice&logoColor=white" />
 </p>
 
-<h3 align="center">👂 Improve Your Listening Skills</h3>
+<h3 align="center">🗣️ Improve Your Speaking Skills</h3>
 
 <p align="center">
-  Listening is an essential part of effective communication. 
-  Developing active listening skills helps us understand information, 
-  recognize different perspectives, and respond appropriately.
-</p>
-
-<p align="center">
-  <i>"Great communication begins with great listening."</i>
+  Speaking is an essential part of effective communication.
+  Developing speaking skills helps us express our thoughts,
+  share ideas confidently, and communicate clearly with others.
 </p>
 
 <p align="center">
-  <sub>Focus on understanding, paying attention, and responding thoughtfully.</sub>
+  <i>"Your voice reflects your thoughts. Speak with confidence and clarity."</i>
+</p>
+
+<p align="center">
+  <sub>Focus on fluency, pronunciation, confidence, and clear expression.</sub>
 </p>
 
 ---
